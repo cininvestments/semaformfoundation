@@ -137,24 +137,6 @@ function Sparkles({ className }: IconProps) {
   );
 }
 
-function ShieldCheck({ className }: IconProps) {
-  return (
-    <svg
-      className={className}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
-      <path d="m9 12 2 2 4-4" />
-    </svg>
-  );
-}
-
 export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF8F2]">
@@ -163,7 +145,7 @@ export default function HomePage() {
 
       <main className="flex-1">
         {/* 1. HERO SECTION */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 md:pt-16 md:pb-28">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 md:pt-14 md:pb-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
             <FadeIn className="lg:col-span-6 space-y-5 sm:space-y-6">
               <p className="inline-flex items-center gap-2.5 exact-body text-xs font-bold tracking-[0.18em] uppercase text-[#153f2b]">
@@ -206,7 +188,8 @@ export default function HomePage() {
                   </span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
-                <p className="inline-flex items-start sm:items-center gap-2.5 exact-body text-xs sm:text-sm text-[#4A6656] font-medium">
+
+                <p className="w-full inline-flex items-start sm:items-center gap-2.5 exact-body text-xs sm:text-sm text-[#4A6656] font-medium pt-1">
                   <svg
                     className="w-4 h-4 text-[#4A6656] shrink-0 mt-0.5 sm:mt-0"
                     viewBox="0 0 24 24"
@@ -224,12 +207,11 @@ export default function HomePage() {
               </div>
             </FadeIn>
 
-            {/* Right Collage: Tighter Spacing & Responsive Across Mobile/Desktop */}
+            {/* Right Collage */}
             <FadeIn
               delay={0.15}
               className="lg:col-span-6 relative pt-2 pr-2 sm:pr-3 pb-4 sm:pb-5"
             >
-              {/* Top-Left Orange Starburst */}
               <div
                 className="flex items-center justify-center absolute -left-2 sm:-left-7 md:-left-9 top-3 sm:top-5 w-8 h-8 sm:w-12 sm:h-12 md:w-14 md:h-14 z-20 pointer-events-none"
                 aria-hidden="true"
@@ -249,13 +231,11 @@ export default function HomePage() {
                 </svg>
               </div>
 
-              {/* Dark Forest Green Offset Backing Shape */}
               <div
                 className="absolute bottom-2 sm:bottom-3 right-0 w-[94%] sm:w-[92%] h-[82%] sm:h-[84%] bg-[#153f2b] rounded-tl-[160px] sm:rounded-tl-[230px] rounded-tr-[160px] sm:rounded-tr-[230px] rounded-br-[24px] sm:rounded-br-[34px] rounded-bl-[20px] sm:rounded-bl-[24px] z-0"
                 aria-hidden="true"
               />
 
-              {/* Dome-Top Photo Container */}
               <div className="relative overflow-hidden aspect-[4/3.3] sm:aspect-[5/4] bg-[#E5F3D4] rounded-tl-[160px] sm:rounded-tl-[230px] rounded-tr-[160px] sm:rounded-tr-[230px] rounded-br-[20px] sm:rounded-br-[28px] rounded-bl-[20px] sm:rounded-bl-[24px] z-10">
                 <img
                   src="/images/hero.png"
@@ -264,7 +244,6 @@ export default function HomePage() {
                 />
               </div>
 
-              {/* Top-Right Tilted Lime Sticker */}
               <div className="absolute top-0 right-0 sm:-right-1 w-20 h-20 sm:w-26 sm:h-26 rounded-full bg-[#D4F07D] text-[#153f2b] border border-[#153f2b] flex flex-col items-center justify-center text-center p-2 shadow-sm rotate-12 z-20">
                 <Heart className="w-8! h-8! sm:w-5 sm:h-5 fill-[#153f2b] text-[#153f2b] mb-0.5" />
                 <span className="exact-body text-[10px] sm:text-[13px] font-bold leading-[1.15]">
@@ -274,7 +253,6 @@ export default function HomePage() {
                 </span>
               </div>
 
-              {/* Bottom-Left Offset Shadow Card */}
               <div className="relative sm:absolute bottom-0 sm:-bottom-1 left-1 sm:-left-3 -mt-5 sm:mt-0 bg-[#FAF8F2] border border-[#153f2b]/25 shadow-[3px_3px_0px_#153f2b] sm:shadow-[4px_4px_0px_#153f2b] rounded-2xl px-3.5 py-2.5 sm:px-5 sm:py-3.5 flex items-center gap-3 w-[94%] sm:w-auto sm:max-w-sm z-20">
                 <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-[#FF6B2B] flex items-center justify-center shrink-0">
                   <Sprout className="w-4 h-4 sm:w-5 sm:h-5 text-[#153f2b]" />
@@ -307,8 +285,8 @@ export default function HomePage() {
         </FadeIn>
 
         {/* 3. 3-CARD CAUSE SECTION */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
-          <FadeIn className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18 md:py-24">
+          <FadeIn className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
               <p className="exact-body text-xs font-bold tracking-[0.14em] uppercase text-[#4A6656] mb-3">
                 Different causes. A shared belief.
@@ -326,7 +304,6 @@ export default function HomePage() {
           </FadeIn>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7">
-            {/* Card 1 */}
             <FadeIn
               delay={0.05}
               className="group rounded-[24px] sm:rounded-[28px] overflow-hidden bg-[#E5F3D4] flex flex-col"
@@ -345,7 +322,7 @@ export default function HomePage() {
               <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
                 <Sprout className="w-10 h-10 text-[#153f2b]" />
                 <div>
-                  <h3 className="displayFont text-[22px]! sm:text-[22px] font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
+                  <h3 className="displayFont text-[22px]! font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
                     A greener tomorrow
                   </h3>
                   <p className="exact-body text-[#4A6656] font-medium">
@@ -356,7 +333,6 @@ export default function HomePage() {
               </div>
             </FadeIn>
 
-            {/* Card 2 */}
             <FadeIn
               delay={0.15}
               className="group rounded-[24px] sm:rounded-[28px] overflow-hidden bg-[#FCE4D6] flex flex-col"
@@ -378,7 +354,7 @@ export default function HomePage() {
                   strokeWidth={1.75}
                 />
                 <div>
-                  <h3 className="displayFont text-[22px]! sm:text-[22px] font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
+                  <h3 className="displayFont text-[22px]! font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
                     A chance to learn
                   </h3>
                   <p className="exact-body text-[#4A6656] font-medium">
@@ -389,7 +365,6 @@ export default function HomePage() {
               </div>
             </FadeIn>
 
-            {/* Card 3 */}
             <FadeIn
               delay={0.25}
               className="group rounded-[24px] sm:rounded-[28px] overflow-hidden bg-[#F7F1C6] flex flex-col"
@@ -411,7 +386,7 @@ export default function HomePage() {
                   strokeWidth={1.75}
                 />
                 <div>
-                  <h3 className="displayFont text-[22px]! sm:text-[22px] font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
+                  <h3 className="displayFont text-[22px]! font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
                     Stronger communities
                   </h3>
                   <p className="exact-body text-[#4A6656] font-medium">
@@ -422,8 +397,8 @@ export default function HomePage() {
             </FadeIn>
           </div>
 
-          <FadeIn delay={0.2} className="text-center mt-12">
-            <p className="exact-body text-[#4A6656] text-[14px] font-medium gap-3 flex items-center justify-center">
+          <FadeIn delay={0.2} className="text-center mt-10">
+            <p className="exact-body text-[#4A6656] text-[14px] font-medium gap-3 flex flex-wrap items-center justify-center">
               Whatever moves you, there’s a place to begin.
               <Link
                 href="/explore"
@@ -436,14 +411,14 @@ export default function HomePage() {
         </section>
 
         {/* 4. VIBRANT ORANGE STATEMENT BANNER */}
-        <section className="relative bg-[#FF6B2B] py-24 md:py-32 overflow-hidden">
+        <section className="relative bg-[#FF6B2B] py-20 md:py-28 overflow-hidden">
           <div
             className="pointer-events-none absolute -top-24 -right-24 w-72 h-72 sm:w-96 sm:h-96 rounded-full border-[34px] border-[#FF8C42]/75"
             aria-hidden="true"
           />
 
           <FadeIn className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <p className="exact-body text-xs font-bold tracking-[0.14em] uppercase text-[10px]! text-[#153f2b]/80 mb-4">
+            <p className="exact-body font-bold tracking-[0.14em] uppercase text-[10px]! text-[#153f2b]/80 mb-4">
               Not just applications. Real possibility.
             </p>
 
@@ -466,7 +441,7 @@ export default function HomePage() {
         </section>
 
         {/* 5. DARK FOREST GREEN SECTION */}
-        <section className="bg-[#153f2b] text-[#FAF8F2] py-24 md:py-32">
+        <section className="bg-[#153f2b] text-[#FAF8F2] py-20 md:py-28">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <FadeIn className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12">
               <div>
@@ -535,7 +510,7 @@ export default function HomePage() {
               </FadeIn>
             </div>
 
-            <FadeIn delay={0.3} className="mt-12">
+            <FadeIn delay={0.3} className="mt-10">
               <Link
                 href="/explore"
                 className="inline-flex items-center gap-2.5 bg-[#D4F07D] hover:bg-[#C5E663] text-[#153f2b] exact-body font-semibold px-7 py-4 rounded-full transition-colors"
@@ -547,103 +522,42 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 5B. HANDSHAKE SUMMIT & AWARDS CONVENING SECTION */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 border-b border-[#153f2b]/10">
-          <FadeIn className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
-            <div>
-              <p className="inline-flex items-center gap-2.5 exact-body text-xs font-bold tracking-[0.16em] uppercase text-[#153f2b] mb-3">
+        {/* 6. HANDSHAKE SUMMIT & AWARDS CONVENING BAND */}
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-18 pb-6 md:pt-24 md:pb-8">
+          <FadeIn className="rounded-[28px] bg-[#E5F3D4] border border-[#153f2b]/12 p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div className="space-y-3 max-w-2xl">
+              <p className="inline-flex items-center gap-2 exact-body text-xs font-bold tracking-[0.16em] uppercase text-[#153f2b]">
                 <span
-                  className="w-2.5 h-2.5 rounded-full bg-[#FF6B2B] shrink-0"
+                  className="w-2 h-2 rounded-full bg-[#FF6B2B]"
                   aria-hidden="true"
                 />
                 <span>FLAGSHIP CONVENING &amp; RECOGNITION</span>
               </p>
-              <h2 className="displayFont text-4xl sm:text-5xl lg:text-[50px] font-bold leading-[1.05] tracking-[-2.2px] text-[#153f2b]">
-                Handshake Summit
-                <span className="block editorialFont text-3xl sm:text-4xl lg:text-[44px] leading-tight mt-1">
-                  &amp; Awards across global stages.
-                </span>
+              <h2 className="displayFont text-3xl sm:text-4xl font-bold tracking-[-1.6px] text-[#153f2b]">
+                Handshake Summit &amp; Awards
               </h2>
-            </div>
-
-            <div className="space-y-4 max-w-md">
-              <p className="exact-body text-[#4A6656] font-medium leading-relaxed">
-                Held on the sidelines of major global gatherings, Handshake
-                editions spotlight honorees, spark Deal Circles introductions,
-                and connect verified changemakers directly to capital.
+              <p className="exact-body text-sm sm:text-base text-[#4A6656] font-medium leading-relaxed">
+                Held on the sidelines of COP, World Bank Meetings, CSW, UNGA,
+                WEF, and Cannes Lions—honoring changemakers, sparking Deal
+                Circles introductions, and connecting verified missions to
+                funding.
               </p>
-              <Link
-                href="/handshake-summit"
-                className="inline-flex items-center gap-2 bg-[#153f2b] hover:bg-[#0E2B1B] text-[#FAF8F2] exact-body font-semibold px-6 py-3 rounded-full transition-colors"
-              >
-                <span>Explore Handshake editions</span>
-                <ArrowUpRight className="w-4 h-4 text-[#D4F07D]" />
-              </Link>
             </div>
+
+            <Link
+              href="/handshake-summit"
+              className="inline-flex items-center gap-2.5 bg-[#153f2b] hover:bg-[#0E2B1B] text-[#FAF8F2] exact-body font-semibold px-7 py-4 rounded-full transition-colors shrink-0 self-start lg:self-center"
+            >
+              <span>Explore Handshake Summit</span>
+              <ArrowUpRight className="w-4 h-4 text-[#D4F07D]" />
+            </Link>
           </FadeIn>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <FadeIn
-              delay={0.05}
-              className="rounded-[24px] bg-[#E5F3D4] p-6 sm:p-7 flex flex-col justify-between space-y-5"
-            >
-              <span className="inline-block self-start bg-[#153f2b] text-[#FAF8F2] bodyFont text-[11px] font-semibold px-3 py-1 rounded-full">
-                UN Climate Sideline
-              </span>
-              <div>
-                <h3 className="displayFont text-2xl font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
-                  Handshake COP
-                </h3>
-                <p className="exact-body text-[#4A6656] font-medium">
-                  Climate finance, local adaptation, and frontline community
-                  innovation.
-                </p>
-              </div>
-            </FadeIn>
-
-            <FadeIn
-              delay={0.12}
-              className="rounded-[24px] bg-[#FCE4D6] p-6 sm:p-7 flex flex-col justify-between space-y-5"
-            >
-              <span className="inline-block self-start bg-[#153f2b] text-[#FAF8F2] bodyFont text-[11px] font-semibold px-3 py-1 rounded-full">
-                UN CSW Sideline
-              </span>
-              <div>
-                <h3 className="displayFont text-2xl font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
-                  Handshake CSW
-                </h3>
-                <p className="exact-body text-[#4A6656] font-medium">
-                  Women&apos;s economic empowerment, leadership recognition, and
-                  gender-aligned capital.
-                </p>
-              </div>
-            </FadeIn>
-
-            <FadeIn
-              delay={0.2}
-              className="rounded-[24px] bg-[#F7F1C6] p-6 sm:p-7 flex flex-col justify-between space-y-5"
-            >
-              <span className="inline-block self-start bg-[#153f2b] text-[#FAF8F2] bodyFont text-[11px] font-semibold px-3 py-1 rounded-full">
-                UNGA, WEF &amp; Cannes Lions
-              </span>
-              <div>
-                <h3 className="displayFont text-2xl font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
-                  Global Editions &amp; Awards
-                </h3>
-                <p className="exact-body text-[#4A6656] font-medium">
-                  Honoring Global Pioneers and Elite Humanitarian Hall of Fame
-                  leaders with Deal Circles access.
-                </p>
-              </div>
-            </FadeIn>
-          </div>
         </section>
 
-        {/* 6. VOLUNTEER / COMMUNITY SPLIT SECTION */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
+        {/* 7. VOLUNTEER / COMMUNITY SPLIT SECTION */}
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             <FadeIn className="lg:col-span-6 relative pt-4 pr-3 pb-4">
-              {/* Rounded Rectangular Photo Container */}
               <div className="overflow-hidden aspect-[4/3.6] rounded-2xl sm:rounded-3xl bg-[#E5F3D4]">
                 <img
                   src="/images/04-img.png"
@@ -652,7 +566,6 @@ export default function HomePage() {
                 />
               </div>
 
-              {/* Top-Right Orange Circle Sticker with HandHeart */}
               <div className="absolute -top-2 right-0 sm:-right-3 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#FF6B2B] border border-[#153f2b] text-[#153f2b] flex flex-col items-center justify-center text-center p-2.5 shadow-sm -rotate-12 z-10">
                 <HandHeart
                   className="w-10 h-10 text-[#153f2b] mb-1"
@@ -665,7 +578,6 @@ export default function HomePage() {
                 </span>
               </div>
 
-              {/* Bottom-Left Tilted Rectangular Lime Strip */}
               <div className="absolute bottom-1 -left-2 sm:-left-4 bg-[#D4F07D] text-[#153f2b] shadow-[-3px_3px_0px_#153f2b] exact-body text-xs sm:text-sm font-bold px-4 sm:px-5 py-2.5 sm:py-3 -rotate-3 z-10">
                 A little time. A lasting difference.
               </div>
@@ -703,8 +615,8 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 7. FULL-BLEED LIME GREEN CLOSING CTA BANNER */}
-        <section className="bg-[#D4F07D] py-24 md:py-28 px-4 text-center">
+        {/* 8. FULL-BLEED LIME GREEN CLOSING CTA BANNER */}
+        <section className="bg-[#D4F07D] py-20 md:py-24 px-4 text-center">
           <FadeIn className="max-w-4xl mx-auto space-y-6">
             <p className="exact-body text-[11px] sm:text-xs font-bold tracking-[0.18em] uppercase text-[#153f2b]">
               HERE&apos;S TO WHAT YOU&apos;LL MAKE POSSIBLE
@@ -730,74 +642,6 @@ export default function HomePage() {
             <p className="exact-body text-xs sm:text-[13px] text-[#153f2b]/85 font-medium">
               Start with your organization. Build from there.
             </p>
-          </FadeIn>
-        </section>
-
-        {/* 8. NONPROFIT CREDIBILITY, TRANSPARENCY & TRUST STRIP */}
-        <section className="bg-[#FAF8F2] py-16 md:py-20 px-4 sm:px-6 lg:px-8 border-t border-[#153f2b]/10">
-          <FadeIn className="max-w-6xl mx-auto text-center space-y-8">
-            <div className="space-y-2">
-              <p className="exact-body text-[11px] sm:text-xs font-bold tracking-[0.16em] uppercase text-[#4A6656]">
-                ACCOUNTABILITY &amp; TRANSPARENCY
-              </p>
-              <h2 className="displayFont text-2xl sm:text-3xl font-bold tracking-[-0.02em] text-[#153f2b]">
-                Built for verified impact and clear governance.
-              </h2>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
-              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
-                <div className="flex items-center gap-2 text-[#153f2b]">
-                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
-                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
-                    Document Verification
-                  </span>
-                </div>
-                <p className="exact-body text-xs text-[#4A6656] font-medium">
-                  Registration certificates, tax-exempt status, proof of
-                  address, and board checks.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
-                <div className="flex items-center gap-2 text-[#153f2b]">
-                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
-                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
-                    Geo-Tagged Regions
-                  </span>
-                </div>
-                <p className="exact-body text-xs text-[#4A6656] font-medium">
-                  Structured across Africa, North America, and Europe by country
-                  and city.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
-                <div className="flex items-center gap-2 text-[#153f2b]">
-                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
-                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
-                    Staged Milestones
-                  </span>
-                </div>
-                <p className="exact-body text-xs text-[#4A6656] font-medium">
-                  Evidence-backed funding stages and transparent impact
-                  reporting dashboards.
-                </p>
-              </div>
-
-              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
-                <div className="flex items-center gap-2 text-[#153f2b]">
-                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
-                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
-                    Semaform Foundation
-                  </span>
-                </div>
-                <p className="exact-body text-xs text-[#4A6656] font-medium">
-                  Clear simulated demo indicators on AI matching, payments, and
-                  disbursements.
-                </p>
-              </div>
-            </div>
           </FadeIn>
         </section>
       </main>

@@ -1,0 +1,1913 @@
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "collectedAt": "2026-09-07T20:03:53.115Z",
+  "description": "Real source-backed grant programs and calls for demo browsing. Not eligibility-confirmed recommendations. Status is a dated source snapshot.",
+  "sources": [
+    "www.un.org",
+    "www.globalfundforwomen.org",
+    "www.international-climate-initiative.com",
+    "thepollinationproject.org",
+    "apply.ruffordsmallgrants.org",
+    "www.ned.org",
+    "www.tnlcommunityfund.org.uk",
+    "www.grants.gov"
+  ],
+  "count": 51,
+  "errors": [],
+  "grants": [
+    {
+      "id": "pollination-seed-grants",
+      "title": "Grassroots Changemaker Seed Grants",
+      "funder": "The Pollination Project",
+      "summary": "Small seed awards for volunteer-led projects creating positive community change.",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 500,
+      "regions": [
+        "Worldwide"
+      ],
+      "geography": "Worldwide, subject to payment and program restrictions",
+      "sectors": [
+        "Education",
+        "Climate",
+        "Women"
+      ],
+      "sourceUrl": "https://thepollinationproject.org/apply/",
+      "deadline": null,
+      "deadlineLabel": "Rolling review; completed applications reviewed the following month",
+      "sourceStatus": "Rolling",
+      "eligibilityNotes": "Annual organization budget below USD 50,000; project budget below USD 10,000; no paid staff. Prior funding, animal-product and other restrictions apply.",
+      "sourceEvidence": "The application guide describes worldwide eligibility, rolling review and seed funding up to USD 500.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "0bc072fdcdc2c3b9fb3ea4127c6e8876902ccf28b93c7e54eb4255459b06ac70"
+      }
+    },
+    {
+      "id": "rufford-small-grants",
+      "title": "Rufford Small Grants for Nature Conservation",
+      "funder": "The Rufford Foundation",
+      "summary": "Staged support for early-career conservationists protecting threatened wildlife and habitats.",
+      "currency": "GBP",
+      "minAmount": 7000,
+      "maxAmount": 18000,
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania"
+      ],
+      "geography": "Eligible emerging and developing economies",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://apply.ruffordsmallgrants.org/",
+      "deadline": null,
+      "deadlineLabel": "Applications accepted throughout the year",
+      "sourceStatus": "Rolling",
+      "eligibilityNotes": "Early-career conservation focus; country and species criteria apply. Award amount depends on the applicant's stage in the funding program.",
+      "sourceEvidence": "The application portal describes four funding stages, a GBP 7,000–18,000 range and year-round applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "7bba9641d08ea8b229471ef1b7e014b1b39c1265eece4d0f9b55ae0aaacababd"
+      }
+    },
+    {
+      "id": "ned-democracy-grants",
+      "title": "Democracy and Human Rights Grants",
+      "funder": "National Endowment for Democracy",
+      "summary": "Support for independent civic groups strengthening democratic institutions and human rights.",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America"
+      ],
+      "geography": "Eligible countries outside established democracies; see NED regional criteria",
+      "sectors": [
+        "Human rights"
+      ],
+      "sourceUrl": "https://www.ned.org/apply-for-grant/en/",
+      "deadline": "2026-09-21",
+      "deadlineLabel": "21 September 2026; confirm cutoff time with NED",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Nongovernmental organizations only. Projects in the United States and other established democracies are excluded. Regional and program review is required.",
+      "sourceEvidence": "The English application page lists the September 2026 proposal deadline and NGO eligibility.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "e03a901877531acae537a79669f9c61e1c75d9f48e8edbec0b639af89ceab002"
+      }
+    },
+    {
+      "id": "lottery-community-action",
+      "title": "Community Action",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Locally organized activities that build social connections.",
+      "currency": "GBP",
+      "minAmount": 20001,
+      "maxAmount": 250000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/community-action",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £20,001 to £250,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "d67d59d181d6aacc002ec213c2d0fbfc4c45d0df0f3db203aaa9857526db73a2"
+      }
+    },
+    {
+      "id": "lottery-dormant-assets-for-all",
+      "title": "Dormant Assets for All",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Organizational resilience for Northern Ireland's voluntary sector.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Northern Ireland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/dormant-assets-for-all",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: Northern Ireland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "5524e287fe78f7a18e7e48867934d04ef564a5a9463440e2bc83b47e74c5a169"
+      }
+    },
+    {
+      "id": "lottery-fairer-life-chances",
+      "title": "Fairer Life Chances",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Family support and better access to wellbeing services.",
+      "currency": "GBP",
+      "minAmount": 20001,
+      "maxAmount": 500000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/fairer-life-chances",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £20,001 to £500,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "252e07aca416c007c3adb988192bac78a24a7512b39c1d2f728e19610fcc0957"
+      }
+    },
+    {
+      "id": "lottery-national-lottery-awards-for-all-england",
+      "title": "National Lottery Awards for All England",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Small-scale neighborhood projects in England.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "England",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: England; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "a140326905c54ebdb23b40180d3e33c86cc5393202e4d41d84059bf415d08b74"
+      }
+    },
+    {
+      "id": "lottery-national-lottery-awards-for-all-england-environment",
+      "title": "National Lottery Awards for All England – Environment",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Local nature protection and climate action in England.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "England",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england-environment",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: England; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "f03059a5f855b50073ca47781aded071666728073a39c861b7bc7e7421d590ef"
+      }
+    },
+    {
+      "id": "lottery-national-lottery-awards-for-all-northern-ireland",
+      "title": "National Lottery Awards for All Northern Ireland",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Small-scale community initiatives in Northern Ireland.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Northern Ireland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-northern-ireland",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: Northern Ireland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "de1fdacfcf1d8933857881bbb8bb20b18962f896b10f99fe34f5f54d2e53081a"
+      }
+    },
+    {
+      "id": "lottery-national-lottery-awards-for-all-scotland",
+      "title": "National Lottery Awards for All Scotland",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Small-scale community initiatives in Scotland.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-scotland",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "bdfac2b175cda5199c40f22db8b55581140cf7ee721ddbbe43d02c7a8b082419"
+      }
+    },
+    {
+      "id": "lottery-national-lottery-awards-for-all-wales",
+      "title": "National Lottery Awards for All Wales",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Small-scale community initiatives in Wales.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Wales",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-wales",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: Wales; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "b2bde673d2689e34f86f813f329f764a15f16b92b87afed7fc5288bb1377c6ed"
+      }
+    },
+    {
+      "id": "lottery-reaching-communities-england",
+      "title": "Reaching Communities England",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Community-strengthening work by organizations in England.",
+      "currency": "GBP",
+      "minAmount": 20001,
+      "maxAmount": 20000000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "England",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/reaching-communities-england",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £20,001 to £20,000,000; location: England; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "483e2f67d8f7ab1453c4991afef0937702daf36deb5318402ae54adcd8d80c79"
+      }
+    },
+    {
+      "id": "lottery-scottish-land-fund",
+      "title": "Scottish Land Fund",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Community acquisition of land and buildings in Scotland.",
+      "currency": "GBP",
+      "minAmount": 5000,
+      "maxAmount": 1000000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/scottish-land-fund",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £5,000 to £1,000,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "be2264d20e3a4035f738fc07299fcfed8bff1075578824da2b9364287bd577f3"
+      }
+    },
+    {
+      "id": "lottery-strengthening-communities",
+      "title": "Strengthening Communities",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Community-designed wellbeing projects in Northern Ireland.",
+      "currency": "GBP",
+      "minAmount": 20001,
+      "maxAmount": 500000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Northern Ireland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/strengthening-communities",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £20,001 to £500,000; location: Northern Ireland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "297356d1472bdc5d765e1a58d73bb2074d7d8aee9439ddab02e529e58b76ecc9"
+      }
+    },
+    {
+      "id": "lottery-strengthening-organisations",
+      "title": "Strengthening Organisations",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Development funding for existing Scottish grant recipients.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 50000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/strengthening-organisations",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £50,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "e13000a7652fd8fdcf248c63da948a3b24bc9c2d1133416235defc71a9192807"
+      }
+    },
+    {
+      "id": "lottery-the-solidarity-fund",
+      "title": "The Solidarity Fund",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Community power and action against structural disadvantage.",
+      "currency": "GBP",
+      "minAmount": 1000000,
+      "maxAmount": 5000000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "England",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/the-solidarity-fund",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £1,000,000 to £5,000,000; location: England; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "b932cab727c644d187acd9039508f83ada67eb06597e912b351230434d2c6f9e"
+      }
+    },
+    {
+      "id": "lottery-the-uk-fund",
+      "title": "The UK Fund",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Expansion of proven initiatives across the United Kingdom.",
+      "currency": "GBP",
+      "minAmount": 500000,
+      "maxAmount": 5000000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "England, Scotland, Northern Ireland, Wales",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/the-uk-fund",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £500,000 to £5,000,000; location: England, Scotland, Northern Ireland, Wales; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "3d28a7d3f8c21768db4285645fca8fc2aa4d5106ac43e87c2c36e3850a29d617"
+      }
+    },
+    {
+      "id": "lottery-young-start-main-grants",
+      "title": "Young Start - Main Grants",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Multi-year projects developing young people's confidence.",
+      "currency": "GBP",
+      "minAmount": 20001,
+      "maxAmount": 150000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Youth",
+        "Education"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/young-start-main-grants",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £20,001 to £150,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "2c974465d6cfef97a0e330ce45f4dacd1599e8e7e831231bf21e3d7d356be471"
+      }
+    },
+    {
+      "id": "lottery-supporting-great-ideas",
+      "title": "Supporting Great Ideas",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Ambitious approaches to lasting community change in Wales.",
+      "currency": "GBP",
+      "minAmount": 20001,
+      "maxAmount": 500000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Wales",
+      "sectors": [
+        "Community development"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/supporting-great-ideas",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £20,001 to £500,000; location: Wales; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "47d242081dfc7126c07eaab9542046eb1092a8368a50b12f1683fd4474e7ca1c"
+      }
+    },
+    {
+      "id": "lottery-sustainable-steps-wales-egin-grants",
+      "title": "Sustainable Steps Wales - Egin Grants",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Community sustainability and climate initiatives in Wales.",
+      "currency": "GBP",
+      "minAmount": 100,
+      "maxAmount": 35000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Wales",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/sustainable-steps-wales-egin-grants",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £100 to £35,000; location: Wales; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "196e8f4266450288af671be1edd07758cc48853954b662b2f912b15ba51c3395"
+      }
+    },
+    {
+      "id": "lottery-climate-action-fund-food-systems",
+      "title": "Climate Action Fund - Food Systems",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Community action on food security and food systems.",
+      "currency": "GBP",
+      "minAmount": 2500000,
+      "maxAmount": 7000000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "England, Scotland, Northern Ireland, Wales",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/climate-action-fund-food-systems",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £2,500,000 to £7,000,000; location: England, Scotland, Northern Ireland, Wales; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "504f2cad54a10b58b9e5ad52633140d0036d82959336eb049f84e27c61fb85c8"
+      }
+    },
+    {
+      "id": "lottery-young-start-small-grants",
+      "title": "Young Start - Small Grants",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Shorter projects helping young people develop their potential.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland",
+      "sectors": [
+        "Youth",
+        "Education"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/young-start-small-grants",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: Scotland; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "ff44861ccfc915b47be766ca72fc72c80ee5255d5f0510448de19239515431d7"
+      }
+    },
+    {
+      "id": "lottery-small-eco-awards",
+      "title": "Small Eco Awards",
+      "funder": "The National Lottery Community Fund",
+      "summary": "Local environmental activities and access to nature.",
+      "currency": "GBP",
+      "minAmount": 300,
+      "maxAmount": 20000,
+      "regions": [
+        "Europe"
+      ],
+      "geography": "Scotland, Northern Ireland, Wales",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/small-eco-awards",
+      "deadline": null,
+      "deadlineLabel": "No fixed deadline shown in listing; check program page",
+      "sourceStatus": "Open at research",
+      "eligibilityNotes": "Country-specific community funding. Check the program page for legal status, project, financial and other requirements.",
+      "sourceEvidence": "Listing reports £300 to £20,000; location: Scotland, Northern Ireland, Wales; status: Open to applications.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-web-listing",
+        "contentHash": "71ec29ac0338e93e487908ac7cecb0749a86e6288449dc456f7e02ed6dcfe134"
+      }
+    },
+    {
+      "id": "grants-gov-332125",
+      "title": "Chicago FY 2021 – FY 2023 EDA Planning and Local Technical Assistance",
+      "funder": "Bernadette Grafton\nProgram Analyst",
+      "summary": "UPDATED NOTICE - PLEASE READ: April 6, 2023 EDA is excited to announce the launch of its new grants management platform: the Economic Development Grants Experience (EDGE). EDGE was developed to streamline the application and grants management process by implementing a single platform with increased transparency, improved user experience, higher …",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 300000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/332125",
+      "deadline": null,
+      "deadlineLabel": "No closing date provided; check full announcement",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. § 3122) (PWEDA) and EDA’s regulation at 13 C.F.R. § 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. § 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
+      "sourceEvidence": "Opportunity EDA-CHI-TA-CRO-2021-2006849; source status posted; Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification).",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "cda9f1f172f8811e39eb7e226cba1b98ea2f4cea123177a7bdf4fb1104fef52f"
+      },
+      "applicantTypes": [
+        "Native American tribal governments (Federally recognized)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "City or township governments",
+        "State governments",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "County governments",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+      ],
+      "sourceUpdatedAt": "Jun 28, 2023 08:49:44 AM EDT"
+    },
+    {
+      "id": "grants-gov-350299",
+      "title": "Specialized Programs of Research Excellence (SPOREs) in Human Cancers for Years 2024, 2025, and 2026 (P50 Clinical Trial Required)",
+      "funder": "National Institutes of Health",
+      "summary": "Through this funding opportunity announcement (FOA), the National Cancer Institute (NCI) invites applications for P50 Research Center Grants for Specialized Programs of Research Excellence (SPORE). The program will fund P50 SPORE grants to support state-of-the-art investigator-initiated translational research that will contribute to improved pre…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/350299",
+      "deadline": "2026-09-25",
+      "deadlineLabel": "Source deadline: Sep 25, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply. Non-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply. Foreign components, as defined in the NIH Grants Policy Statement, are allowed.",
+      "sourceEvidence": "Opportunity PAR-23-284; source status posted; Education, Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "6e80ebeaf04a61eb72c99cd1ee052f6c26b874c478d25ffc1819ae7bed79195a"
+      },
+      "applicantTypes": [
+        "County governments",
+        "Special district governments",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Native American tribal governments (Federally recognized)",
+        "Small businesses",
+        "Public and State controlled institutions of higher education",
+        "For profit organizations other than small businesses",
+        "Independent school districts",
+        "City or township governments",
+        "Private institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "State governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Public housing authorities/Indian housing authorities"
+      ],
+      "sourceUpdatedAt": "Sep 22, 2023 02:20:30 PM EDT"
+    },
+    {
+      "id": "grants-gov-361206",
+      "title": "ROSS Rapid Response Program",
+      "funder": "Department of Housing and Urban Development",
+      "summary": "The ROSS Rapid Response Program (RRP) awards one-time assistance via a cost-reimbursable grant for service coordination and limited direct services for residents of HUD-assisted housing. The RRP utilizes a simplified application process to promote local leadership and flexibility in addressing urgent social needs caused by unanticipated emergenc…",
+      "currency": "USD",
+      "minAmount": 112500,
+      "maxAmount": 250000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Community Development",
+        "Disaster Prevention and Relief",
+        "Environment",
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/361206",
+      "deadline": "2027-01-25",
+      "deadlineLabel": "Source deadline: Jan 25, 2027 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Eligible Applicants Include: a. Public housing authority (PHA) or Indian housing authority b. Nonprofit, including a PHA affiliate or instrumentality, with or without a 501(c)(3) status from the Internal Revenue Service (IRS), other than an institution of higher education c. Resident associations (RA) with either locally incorporated nonprofit status, (usually designated by the State) or an IRS 501(c)(3) nonprofit status d. Multifamily owner e. Native American tribal government (Federally recognized) f. Indian tribe as defined in Section 4(13) of the Native American Housing Assistance and Self-Determination Act (NAHASDA) (25 U.S.C. 4103) g. Tribally Designated Housing Entity (TDHE) as defined in section 4(22) of NAHASDA h. Faith-based organization",
+      "sourceEvidence": "Opportunity PIH-ROSS-26-001; source status posted; Community Development, Disaster Prevention and Relief, Environment, Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "c29c27a5d3137df277ea072a5d0866f91cbeb5d74b7482310538460c052c4b4b"
+      },
+      "applicantTypes": [
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Public housing authorities/Indian housing authorities"
+      ],
+      "sourceUpdatedAt": "Jan 26, 2026 03:29:58 PM EST"
+    },
+    {
+      "id": "grants-gov-361480",
+      "title": "Collections Stewardship",
+      "funder": "National Endowment for the Humanities",
+      "summary": "The National Endowment for the Humanities (NEH) Division of Collections & Infrastructure is accepting applications for Collections Stewardship, a program to advance the preservation and availability of physical and digital collections important for research, teaching, and public engagement in the humanities. Planning and implementation projects …",
+      "currency": "USD",
+      "minAmount": 50000,
+      "maxAmount": 500000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Humanities"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/361480",
+      "deadline": "2026-12-15",
+      "deadlineLabel": "Source deadline: Dec 15, 2026 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Nonprofit applicant categories are listed; review all conditions in the full announcement.",
+      "sourceEvidence": "Opportunity 20260511-PCS; source status posted; Humanities.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "3cf24049a4a27dcac18f65cb49a276d836a603740a500c3eccfd3759025efd74"
+      },
+      "applicantTypes": [
+        "City or township governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "County governments",
+        "State governments",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Private institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Jul 27, 2026 09:48:04 AM EDT"
+    },
+    {
+      "id": "grants-gov-362676",
+      "title": "Partnership Agreement Grants, FY 2027",
+      "funder": "National Endowment for the Arts",
+      "summary": "The National Endowment for the Arts’ State & Regional Partnership Agreement grants are awarded to the nation’s 56 state and jurisdictional arts agencies (SAAs), and the six regional arts organizations (RAOs) whose members comprise SAAs.",
+      "currency": "USD",
+      "minAmount": 400000,
+      "maxAmount": 2500000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Arts"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/362676",
+      "deadline": "2026-09-29",
+      "deadlineLabel": "Source deadline: Sep 29, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Nonprofit applicant categories are listed; review all conditions in the full announcement.",
+      "sourceEvidence": "Opportunity 2027NEA04PA; source status posted; Arts.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "94985e933747aeb2b8855245602d63238186364cc856e91be20e0b408f67b11d"
+      },
+      "applicantTypes": [
+        "State governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Jun 04, 2026 10:02:19 AM EDT"
+    },
+    {
+      "id": "grants-gov-363482",
+      "title": "Fiscal Year (FY) 2027 AmeriCorps Seniors RSVP Competition",
+      "funder": "Rebecca  Curtis\nGrantor",
+      "summary": "AmeriCorps improves lives, strengthens communities, and fosters civic engagement through service and volunteering. AmeriCorps brings people together to tackle some of the country’s most pressing challenges through national service and volunteerism. AmeriCorps members and AmeriCorps Seniors volunteers serve with organizations dedicated to the imp…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Community Development",
+        "Consumer Protection",
+        "Disaster Prevention and Relief",
+        "Education",
+        "Employment, Labor and Training",
+        "Environment",
+        "Food and Nutrition",
+        "Health",
+        "Housing",
+        "Income Security and Social Services",
+        "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)",
+        "Transportation"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/363482",
+      "deadline": "2026-10-20",
+      "deadlineLabel": "Source deadline: Oct 20, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "State Service Commission and/or States and US TerritoriesFor the category of private institutions of higher education, only non-profit institutions of higher education are eligible.",
+      "sourceEvidence": "Opportunity AC-08-20-2026; source status posted; Community Development, Consumer Protection, Disaster Prevention and Relief, Education, Employment, Labor and Training, Environment, Food and Nutrition, Health, Housing, Income Security and Social Services, Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification), Transportation.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "ca6851049f6384a354e5708541a3388514d60a469013ee4fb4433d6807ba1b87"
+      },
+      "applicantTypes": [
+        "State governments",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Native American tribal governments (Federally recognized)",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "City or township governments",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Private institutions of higher education",
+        "County governments"
+      ],
+      "sourceUpdatedAt": "Aug 20, 2026 12:21:34 PM EDT"
+    },
+    {
+      "id": "grants-gov-332126",
+      "title": "Denver FY 2021 – FY 2023 EDA Planning and Local Technical Assistance",
+      "funder": "Bernadette Grafton\nProgram Analyst",
+      "summary": "UPDATED NOTICE - PLEASE READ: April 6, 2023 EDA is excited to announce the launch of its new grants management platform: the Economic Development Grants Experience (EDGE). EDGE was developed to streamline the application and grants management process by implementing a single platform with increased transparency, improved user experience, higher …",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 300000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/332126",
+      "deadline": null,
+      "deadlineLabel": "No closing date provided; check full announcement",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. § 3122) (PWEDA) and EDA’s regulation at 13 C.F.R. § 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. § 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
+      "sourceEvidence": "Opportunity EDA-DEN-TA-DRO-2021-2006850; source status posted; Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification).",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "1f1e1a701c32d371e13b7f2e9d811c86e4234cc2df3c78c4fea06b9f831d84cf"
+      },
+      "applicantTypes": [
+        "State governments",
+        "County governments",
+        "City or township governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Special district governments",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Jun 28, 2023 08:50:30 AM EDT"
+    },
+    {
+      "id": "grants-gov-350485",
+      "title": "National Institute of General Medical Sciences Predoctoral Basic Biomedical Sciences Research Training Program (T32)",
+      "funder": "National Institutes of Health",
+      "summary": "The goal of the NIGMS Predoctoral Basic Biomedical Sciences Research Training Program is to develop a pool of well-trained scientists available to address the Nations biomedical research agenda. Specifically, this funding opportunity announcement provides support to eligible, domestic institutions to develop and implement effective, evidence-inf…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/350485",
+      "deadline": "2026-09-25",
+      "deadlineLabel": "Source deadline: Sep 25, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply.Non-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.",
+      "sourceEvidence": "Opportunity PAR-23-228; source status posted; Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "f99ba7a29aa01b0564cb9865b9c6fbab857296903aef9a265f2e512cfe5ef145"
+      },
+      "applicantTypes": [
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "State governments",
+        "Native American tribal governments (Federally recognized)",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "County governments",
+        "Small businesses",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Private institutions of higher education",
+        "For profit organizations other than small businesses",
+        "City or township governments",
+        "Public housing authorities/Indian housing authorities",
+        "Independent school districts"
+      ],
+      "sourceUpdatedAt": "Mar 31, 2025 11:26:53 AM EDT"
+    },
+    {
+      "id": "grants-gov-363014",
+      "title": "Scholarly Editions and Translations",
+      "funder": "National Endowment for the Humanities",
+      "summary": "The National Endowment for the Humanities (NEH) Division of Research is accepting applications for the Scholarly Editions and Translations program. The purpose of this program is to support collaborative teams who edit, annotate, and translate foundational humanities texts that are vital to generating new scholarship but are not available in ade…",
+      "currency": "USD",
+      "minAmount": 1,
+      "maxAmount": 1000000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Humanities"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/363014",
+      "deadline": "2026-09-16",
+      "deadlineLabel": "Source deadline: Sep 16, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Nonprofit applicant categories are listed; review all conditions in the full announcement.",
+      "sourceEvidence": "Opportunity 20260916-RQ; source status posted; Humanities.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "863f701fff2d6b9e9cb8bd484d3ad08e53f5918e3305765cb2ddd4d8a0b82a44"
+      },
+      "applicantTypes": [
+        "State governments",
+        "County governments",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "City or township governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Private institutions of higher education",
+        "Native American tribal governments (Federally recognized)"
+      ],
+      "sourceUpdatedAt": "Jun 30, 2026 12:00:40 PM EDT"
+    },
+    {
+      "id": "grants-gov-363696",
+      "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Competitive Grants",
+      "funder": "Rebecca  Curtis\nGrantor",
+      "summary": "AmeriCorps improves lives, strengthens communities, and fosters civic engagement through service and volunteering. AmeriCorps brings people together to tackle some of the country’s most pressing challenges through national service and volunteerism. AmeriCorps members serve with organizations dedicated to the improvement of communities and those …",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Community Development",
+        "Disaster Prevention and Relief",
+        "Education",
+        "Employment, Labor and Training",
+        "Environment",
+        "Food and Nutrition",
+        "Health",
+        "Housing",
+        "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/363696",
+      "deadline": "2027-01-13",
+      "deadlineLabel": "Source deadline: Jan 13, 2027 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "State Service Commission and/or States and US Territories",
+      "sourceEvidence": "Opportunity AC-08-28-26; source status posted; Community Development, Disaster Prevention and Relief, Education, Employment, Labor and Training, Environment, Food and Nutrition, Health, Housing, Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification).",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "b6bb3194af3c9d659db2360aa10c2a8ed5d8f35dbf505a5963509d601fd0b28d"
+      },
+      "applicantTypes": [
+        "State governments",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "County governments",
+        "City or township governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Special district governments",
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+      ],
+      "sourceUpdatedAt": "Aug 28, 2026 09:48:52 AM EDT"
+    },
+    {
+      "id": "grants-gov-332127",
+      "title": "Seattle FY 2021 – FY 2023 EDA Planning and Local Technical Assistance",
+      "funder": "Bernadette Grafton\nProgram Analyst",
+      "summary": "UPDATED NOTICE - PLEASE READ: April 6, 2023 EDA is excited to announce the launch of its new grants management platform: the Economic Development Grants Experience (EDGE). EDGE was developed to streamline the application and grants management process by implementing a single platform with increased transparency, improved user experience, higher …",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 300000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/332127",
+      "deadline": null,
+      "deadlineLabel": "No closing date provided; check full announcement",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. § 3122) (PWEDA) and EDA’s regulation at 13 C.F.R. § 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. § 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
+      "sourceEvidence": "Opportunity EDA-SEA-TA-SRO-2021-2006853; source status posted; Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification).",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "c5c8fcf2f21e66818552e8aaf0596bf25ecac32362faf07cdc71fb5c2951ccc0"
+      },
+      "applicantTypes": [
+        "Native American tribal governments (Federally recognized)",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "County governments",
+        "City or township governments",
+        "State governments",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Jun 28, 2023 08:51:23 AM EDT"
+    },
+    {
+      "id": "grants-gov-350944",
+      "title": "NCI Pathway to Independence Award for Early-Stage Postdoctoral Researchers (K99/R00 - Independent Clinical Trial Required)",
+      "funder": "National Institutes of Health",
+      "summary": "The purpose of the NCI Pathway to Independence Award for Early-Stage Postdoctoral Researchers (K99/R00) program is to increase and maintain a strong cohort of new and talented, NCI-supported, independent investigators. This program is designed for postdoctoral fellows with research and/or clinical doctoral degrees who do not require an extended …",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/350944",
+      "deadline": "2026-10-14",
+      "deadlineLabel": "Source deadline: Oct 14, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply. Non-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply. Foreign components, as defined in the NIH Grants Policy Statement, are allowed.",
+      "sourceEvidence": "Opportunity PAR-23-287; source status posted; Education, Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "b0b3a9548213dcb524ad173e36035dca62d8df726a974c59befb8a9dd3775c93"
+      },
+      "applicantTypes": [
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Special district governments",
+        "Independent school districts",
+        "Small businesses",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "City or township governments",
+        "Public housing authorities/Indian housing authorities",
+        "County governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "For profit organizations other than small businesses",
+        "Public and State controlled institutions of higher education",
+        "Private institutions of higher education",
+        "State governments",
+        "Native American tribal governments (Federally recognized)"
+      ],
+      "sourceUpdatedAt": "Nov 09, 2023 10:26:45 AM EST"
+    },
+    {
+      "id": "grants-gov-363084",
+      "title": "Collaborative Research",
+      "funder": "National Endowment for the Humanities",
+      "summary": "The program supports groups of two or more scholars increasing humanistic knowledge through the preparation of a manuscript for print publication, the creation of a scholarly digital project, or the planning of an international collaboration. Projects must pursue significant research questions and lead toward an interpretive product. This year’s…",
+      "currency": "USD",
+      "minAmount": 1,
+      "maxAmount": 250000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Humanities"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/363084",
+      "deadline": "2026-09-16",
+      "deadlineLabel": "Source deadline: Sep 16, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Nonprofit applicant categories are listed; review all conditions in the full announcement.",
+      "sourceEvidence": "Opportunity 20260916-RZ; source status posted; Humanities.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "482892713599f8d93b7bd5863f13aeb06e6058b7a8b8757f19f500f04a26e104"
+      },
+      "applicantTypes": [
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "State governments",
+        "City or township governments",
+        "County governments",
+        "Native American tribal governments (Federally recognized)",
+        "Special district governments"
+      ],
+      "sourceUpdatedAt": "Jul 08, 2026 10:17:23 AM EDT"
+    },
+    {
+      "id": "grants-gov-332138",
+      "title": "Philadelphia FY 2021 – FY 2023 EDA Planning and Local Technical Assistance",
+      "funder": "Bernadette Grafton\nProgram Analyst",
+      "summary": "UPDATED NOTICE - PLEASE READ: April 6, 2023 EDA is excited to announce the launch of its new grants management platform: the Economic Development Grants Experience (EDGE). EDGE was developed to streamline the application and grants management process by implementing a single platform with increased transparency, improved user experience, higher …",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 300000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/332138",
+      "deadline": null,
+      "deadlineLabel": "No closing date provided; check full announcement",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. § 3122) (PWEDA) and EDA’s regulation at 13 C.F.R. § 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. § 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
+      "sourceEvidence": "Opportunity EDA-PHI-TA-PRO-2021-2006851; source status posted; Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification).",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "a4faa618c716c29c612cbbd804e9ea3fcd599cc6e4f3a2fcbd2c870b825c53e2"
+      },
+      "applicantTypes": [
+        "City or township governments",
+        "County governments",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Special district governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "State governments",
+        "Public and State controlled institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Apr 13, 2023 09:40:35 AM EDT"
+    },
+    {
+      "id": "grants-gov-352282",
+      "title": "NIDCD's Mentored Research Education Pathway for Otolaryngology Residents and Medical Students (R25 - Clinical Trial Not Allowed)",
+      "funder": "National Institutes of Health",
+      "summary": "The NIH Research Education Program (R25) supports research education activities in the mission areas of the NIH. The overarching goal of this NIDCD R25 program is to support educational activities that help recruit individuals with specific specialty or disciplinary backgrounds to research careers in biomedical, behavioral and clinical sciences.",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 499999,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/352282",
+      "deadline": "2026-09-29",
+      "deadlineLabel": "Source deadline: Sep 29, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Organizations) are not eligible to applyNon-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.Foreign components, as defined in the NIH Grants Policy Statement, are not allowed.",
+      "sourceEvidence": "Opportunity PAR-24-127; source status posted; Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "20c3a8c15c711dd5223df1cd0aa1edb6924d69df649acf13595f2c03b1125beb"
+      },
+      "applicantTypes": [
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "For profit organizations other than small businesses",
+        "City or township governments",
+        "Independent school districts",
+        "Special district governments",
+        "Private institutions of higher education",
+        "State governments",
+        "Small businesses",
+        "County governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Public housing authorities/Indian housing authorities",
+        "Native American tribal governments (Federally recognized)",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Apr 02, 2025 03:51:20 PM EDT"
+    },
+    {
+      "id": "grants-gov-355297",
+      "title": "National Cancer Institute Youth Enjoy Science Research Education Program (R25 Clinical Trial Not Allowed)",
+      "funder": "National Institutes of Health",
+      "summary": "The NIH Research Education Program (R25) supports research education activities in the mission areas of the NIH. The overarching goal of this R25 program is to encourage individuals who have not had substantial biomedical research experience, or who have the potential to significantly benefit from additional biomedical research experience to pur…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 400000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/355297",
+      "deadline": "2026-09-28",
+      "deadlineLabel": "Source deadline: Sep 28, 2026 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Organizations) are not eligible to applyNon-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.Foreign components, as defined in the NIH Grants Policy Statement, are not allowed.",
+      "sourceEvidence": "Opportunity RFA-CA-24-026; source status posted; Education, Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "3e4cce81ea442accea63abdbc9dfade9e670b0510faaf100877f53c0cba7c747"
+      },
+      "applicantTypes": [
+        "Independent school districts",
+        "Public housing authorities/Indian housing authorities",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Private institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "City or township governments",
+        "County governments",
+        "Small businesses",
+        "State governments",
+        "Special district governments",
+        "For profit organizations other than small businesses"
+      ],
+      "sourceUpdatedAt": "Mar 31, 2025 09:49:46 AM EDT"
+    },
+    {
+      "id": "grants-gov-356620",
+      "title": "Research Experiences and/or Mentoring Networks through Research Education to Enhance Clinician-Scientists' Participation in NIDCDs Research (R25 Clinical Trial Not Allowed)",
+      "funder": "National Institutes of Health",
+      "summary": "The NIH Research Education Program (R25) supports research education activities in the mission areas of the NIH. The overarching goal of this R25 program is to support educational activities that help recruit individuals with specific specialty or disciplinary backgrounds to research careers in biomedical, behavioral and clinical sciences.",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": 250000,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/356620",
+      "deadline": "2027-09-29",
+      "deadlineLabel": "Source deadline: Sep 29, 2027 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Organizations) are not eligible to applyNon-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.Foreign components, as defined in the NIH Grants Policy Statement, are allowed.",
+      "sourceEvidence": "Opportunity PAR-25-020; source status posted; Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "42cf44760b6c921c247161b6d56d49742834ac1990b8a0e6e68f93937bdb0be0"
+      },
+      "applicantTypes": [
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Small businesses",
+        "City or township governments",
+        "Special district governments",
+        "County governments",
+        "For profit organizations other than small businesses",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public housing authorities/Indian housing authorities",
+        "Private institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "State governments",
+        "Independent school districts"
+      ],
+      "sourceUpdatedAt": "Apr 02, 2025 03:29:56 PM EDT"
+    },
+    {
+      "id": "grants-gov-356690",
+      "title": "Interventions to expand cancer screening and preventive services to ADVANCE health in populations that experience health disparities (R01, Clinical Trial Required)",
+      "funder": "National Institutes of Health",
+      "summary": "The Office of Disease Prevention (ODP) and participating National Institutes of Health (NIH) Institutes, Centers, and Offices (ICs) are issuing this R01 to solicit applications to address barriers and facilitators that impede use or uptake of cancer screening and preventive services in populations that experience health disparities. Intervention…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/356690",
+      "deadline": "2027-01-07",
+      "deadlineLabel": "Source deadline: Jan 07, 2027 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Organizations) are not eligible to apply.Non-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.Foreign components, as defined in the NIH Grants Policy Statement, are allowed.",
+      "sourceEvidence": "Opportunity PAR-25-098; source status posted; Education, Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "4f376409dfd750f57d562a001a0d9e04c9768dca574ff29699f733718ae41b21"
+      },
+      "applicantTypes": [
+        "City or township governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Small businesses",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "County governments",
+        "Native American tribal governments (Federally recognized)",
+        "Independent school districts",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "State governments",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Private institutions of higher education",
+        "For profit organizations other than small businesses",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public housing authorities/Indian housing authorities"
+      ],
+      "sourceUpdatedAt": "Apr 03, 2025 11:11:14 AM EDT"
+    },
+    {
+      "id": "grants-gov-356893",
+      "title": "Dissemination and Implementation Research in Health (R01 Clinical Trial Optional)",
+      "funder": "National Institutes of Health",
+      "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support studies that will identify, develop, and/or test strategies for overcoming barriers to the adoption, adaptation, integration, sustainability, scale-up, and spread of evidence-based interventions, practices, programs, tools, treatments, guidelines, and policies (hereafter refe…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Environment",
+        "Food and Nutrition",
+        "Health",
+        "Income Security and Social Services"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/356893",
+      "deadline": "2028-01-07",
+      "deadlineLabel": "Source deadline: Jan 07, 2028 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+      "sourceEvidence": "Opportunity PAR-25-144; source status posted; Education, Environment, Food and Nutrition, Health, Income Security and Social Services.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "24aad2402f1d1ab75affc7648b75d69bd5af4182e4e54df5ddcf222a82975751"
+      },
+      "applicantTypes": [
+        "County governments",
+        "State governments",
+        "Special district governments",
+        "For profit organizations other than small businesses",
+        "Native American tribal governments (Federally recognized)",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "City or township governments",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Independent school districts",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Small businesses",
+        "Private institutions of higher education",
+        "Public housing authorities/Indian housing authorities"
+      ],
+      "sourceUpdatedAt": "Mar 31, 2025 09:46:29 AM EDT"
+    },
+    {
+      "id": "grants-gov-356907",
+      "title": "Dissemination and Implementation Research in Health (R03 Clinical Trial Not Allowed)",
+      "funder": "National Institutes of Health",
+      "summary": "The purpose of this Funding Opportunity Announcement (FOA) is to support studies that will identify, develop, and/or test strategies for overcoming barriers to the adoption, adaptation, integration, scale-up, and sustainability of evidence-based interventions, practices, programs, tools, treatments, guidelines, and policies. Conversely, there is…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Environment",
+        "Health",
+        "Income Security and Social Services"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/356907",
+      "deadline": "2028-01-07",
+      "deadlineLabel": "Source deadline: Jan 07, 2028 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+      "sourceEvidence": "Opportunity PAR-25-233; source status posted; Education, Environment, Health, Income Security and Social Services.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "88768d299cfbd9bb363b194afb65ab1251666e4f6a846e7585df48acfd6ef5fe"
+      },
+      "applicantTypes": [
+        "City or township governments",
+        "Native American tribal governments (Federally recognized)",
+        "Special district governments",
+        "State governments",
+        "Independent school districts",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Public and State controlled institutions of higher education",
+        "Private institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "County governments",
+        "For profit organizations other than small businesses",
+        "Public housing authorities/Indian housing authorities",
+        "Small businesses"
+      ],
+      "sourceUpdatedAt": "Mar 31, 2025 09:44:47 AM EDT"
+    },
+    {
+      "id": "grants-gov-356920",
+      "title": "Dissemination and Implementation Research in Health (R21 Clinical Trial Optional)",
+      "funder": "National Institutes of Health",
+      "summary": "The purpose of this Funding Opportunity Announcement (FOA) is to support studies that will identify, develop, and/or test strategies for overcoming barriers to the adoption, adaptation, integration, scale-up, and sustainability of evidence-based interventions, practices, programs, tools, treatments, guidelines, and policies. Conversely, there is…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Environment",
+        "Health",
+        "Income Security and Social Services"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/356920",
+      "deadline": "2028-01-07",
+      "deadlineLabel": "Source deadline: Jan 07, 2028 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+      "sourceEvidence": "Opportunity PAR-25-143; source status posted; Education, Environment, Health, Income Security and Social Services.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "bdefbd6ab36e337caa6f74414ec4010a24f9ece35bf04ac355396229ca462952"
+      },
+      "applicantTypes": [
+        "Public housing authorities/Indian housing authorities",
+        "Independent school districts",
+        "Native American tribal governments (Federally recognized)",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "City or township governments",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "Special district governments",
+        "Private institutions of higher education",
+        "State governments",
+        "Small businesses",
+        "Public and State controlled institutions of higher education",
+        "County governments",
+        "For profit organizations other than small businesses",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+      ],
+      "sourceUpdatedAt": "Mar 31, 2025 09:32:57 AM EDT"
+    },
+    {
+      "id": "grants-gov-357021",
+      "title": "Population Approaches to Reducing Alcohol-related Cancer Risk (R01 Clinical Trial Optional)",
+      "funder": "National Institutes of Health",
+      "summary": "This Notice of Funding Opportunity (NOFO) aims to support research on interdisciplinary population approaches to increasing awareness of the relationship between alcohol and cancer risk, understanding and changing social norms related to alcohol consumption, developing and/or evaluating alcohol policy approaches, and the development, testing, an…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Health"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/357021",
+      "deadline": "2027-01-07",
+      "deadlineLabel": "Source deadline: Jan 07, 2027 12:00:00 AM EST. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+      "sourceEvidence": "Opportunity PAR-25-221; source status posted; Education, Health.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "6091570c49d07e5e55c80ac3fcd3b47c389e8d9c53669cb9e2c1394ba33a87d2"
+      },
+      "applicantTypes": [
+        "Private institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Independent school districts",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "City or township governments",
+        "Public housing authorities/Indian housing authorities",
+        "Native American tribal governments (Federally recognized)",
+        "County governments",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "For profit organizations other than small businesses",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "State governments",
+        "Special district governments",
+        "Public and State controlled institutions of higher education",
+        "Small businesses"
+      ],
+      "sourceUpdatedAt": "Mar 31, 2025 09:42:41 AM EDT"
+    },
+    {
+      "id": "grants-gov-357140",
+      "title": "Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant (Parent T32)",
+      "funder": "National Institutes of Health",
+      "summary": "The National Institutes of Health (NIH) will award Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grants (T32) to eligible, domestic institutions to develop and/or enhance predoctoral and postdoctoral research training, including short-term research training, to help ensure that a highly trained workfo…",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [],
+      "geography": "U.S. federal program; project geography must be checked in the full announcement",
+      "sectors": [
+        "Education",
+        "Environment",
+        "Health",
+        "Income Security and Social Services"
+      ],
+      "sourceUrl": "https://www.grants.gov/search-results-detail/357140",
+      "deadline": "2028-05-04",
+      "deadlineLabel": "Source deadline: May 04, 2028 12:00:00 AM EDT. Check the full notice for intermediate dates.",
+      "sourceStatus": "Posted by source",
+      "eligibilityNotes": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession; Non-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply.Non-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.",
+      "sourceEvidence": "Opportunity PA-25-168; source status posted; Education, Environment, Health, Income Security and Social Services.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-api",
+        "contentHash": "976606ecd254f044d4596c9696b9fd6f081c0d6ba9d479038eda9e18417b2493"
+      },
+      "applicantTypes": [
+        "Independent school districts",
+        "Private institutions of higher education",
+        "Native American tribal governments (Federally recognized)",
+        "Public housing authorities/Indian housing authorities",
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+        "Special district governments",
+        "County governments",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Native American tribal organizations (other than Federally recognized tribal governments)",
+        "City or township governments",
+        "State governments",
+        "For profit organizations other than small businesses",
+        "Small businesses"
+      ],
+      "sourceUpdatedAt": "May 13, 2025 01:52:22 PM EDT"
+    },
+    {
+      "id": "undef-project-grants",
+      "title": "United Nations Democracy Fund Project Grants",
+      "funder": "United Nations Democracy Fund",
+      "summary": "Civil society projects supporting participation, democracy and human rights.",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [
+        "Worldwide"
+      ],
+      "geography": "Eligible countries and applicants defined in each funding round",
+      "sectors": [
+        "Human rights"
+      ],
+      "sourceUrl": "https://www.un.org/democracyfund/en/apply-for-funding-faqs",
+      "deadline": null,
+      "deadlineLabel": "Check the current call; no deadline confirmed in this snapshot",
+      "sourceStatus": "Check current call",
+      "eligibilityNotes": "Review the current project proposal guidelines and applicant criteria. This program listing does not confirm an open funding round.",
+      "sourceEvidence": "UNDEF's official applicant FAQ links its proposal, selection and eligibility guidance.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "4aa891ab025c5285937ed2b75a44e355e3ea6891ed458afcf48768f4a2c0be95"
+      }
+    },
+    {
+      "id": "global-fund-women",
+      "title": "Grassroots Feminist Organization Funding",
+      "funder": "Global Fund for Women",
+      "summary": "Flexible support for grassroots feminist organizations advancing gender justice.",
+      "currency": "USD",
+      "minAmount": null,
+      "maxAmount": null,
+      "regions": [
+        "Worldwide"
+      ],
+      "geography": "Global movement-led funding; partner selection applies",
+      "sectors": [
+        "Women",
+        "Human rights"
+      ],
+      "sourceUrl": "https://www.globalfundforwomen.org/how-we-fund-new/",
+      "deadline": null,
+      "deadlineLabel": "Unsolicited applications are not accepted",
+      "sourceStatus": "Invitation only",
+      "eligibilityNotes": "Partners are identified proactively through movement relationships, advisors and research. This is not an open application call.",
+      "sourceEvidence": "The current funding FAQ explicitly says unsolicited applications are not accepted.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "f31a4cb9c65beb36dd17803530b5405b70f2509060ae58a60797e56bec10f24d"
+      }
+    },
+    {
+      "id": "iki-large-grants",
+      "title": "IKI Large Grants",
+      "funder": "International Climate Initiative",
+      "summary": "Consortium grants for ambitious international climate and biodiversity projects.",
+      "currency": "EUR",
+      "minAmount": 5000000,
+      "maxAmount": 20000000,
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania"
+      ],
+      "geography": "Eligible bilateral, regional or global projects under each call",
+      "sectors": [
+        "Climate",
+        "Energy"
+      ],
+      "sourceUrl": "https://www.international-climate-initiative.com/en/find-funding/large-grants/",
+      "deadline": "2026-02-17",
+      "deadlineLabel": "2025 call closed on 17 February 2026, 14:00 CET",
+      "sourceStatus": "Closed round",
+      "eligibilityNotes": "Applications through eligible consortia; call-specific thematic priorities, geography and institutional conditions apply.",
+      "sourceEvidence": "The IKI overview gives EUR 5–20 million awards; the 2025 FAQ specifies the February 2026 deadline.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "a3c7fad2be02b41ca0cec2e83771bdeb3b8679ba931f5b9276c9b6cf7b3040d5"
+      }
+    },
+    {
+      "id": "iki-medium-grants",
+      "title": "IKI Medium Grants",
+      "funder": "International Climate Initiative",
+      "summary": "Partnership funding for climate innovation and biodiversity protection.",
+      "currency": "EUR",
+      "minAmount": 300000,
+      "maxAmount": 800000,
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania"
+      ],
+      "geography": "ODA-eligible partner countries with an eligible lead organization",
+      "sectors": [
+        "Climate"
+      ],
+      "sourceUrl": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
+      "deadline": null,
+      "deadlineLabel": "2025 selection round closed; check the next call",
+      "sourceStatus": "Closed round",
+      "eligibilityNotes": "Lead-organization establishment requirements in Germany and local implementing partners apply. Check turnover and co-financing conditions.",
+      "sourceEvidence": "The IKI overview lists EUR 300,000–800,000 awards and German establishment requirements.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "e5dff1f3094803db944e707ba40e06acaafdd695923e473d920749a705362657"
+      }
+    },
+    {
+      "id": "iki-small-grants",
+      "title": "IKI Small Grants",
+      "funder": "International Climate Initiative",
+      "summary": "Climate and biodiversity project funding for local and regional organizations.",
+      "currency": "EUR",
+      "minAmount": 60000,
+      "maxAmount": 200000,
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "South America",
+        "Oceania"
+      ],
+      "geography": "ODA-eligible countries; check the current country list",
+      "sectors": [
+        "Climate",
+        "Energy"
+      ],
+      "sourceUrl": "https://www.international-climate-initiative.com/en/find-funding/small-grants/",
+      "deadline": null,
+      "deadlineLabel": "2025 selection round closed; check the next call",
+      "sourceStatus": "Closed round",
+      "eligibilityNotes": "Local, national or regional organizations in ODA countries. Additional revenue, duration and institutional requirements apply.",
+      "sourceEvidence": "The IKI funding overview reports a closed selection round and EUR 60,000–200,000 per project.",
+      "demo": true,
+      "eligibilityComplete": false,
+      "eligibilityStatus": "NEEDS_INFORMATION",
+      "collectedAt": "2026-09-07T20:03:53.115Z",
+      "provenance": {
+        "method": "official-page-web-research",
+        "contentHash": "8a561448cce76c5c9c8e3ae6f0779d71782365bfbfda1d835bd548b53a24ae92"
+      }
+    }
+  ]
+}
