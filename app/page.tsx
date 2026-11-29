@@ -274,11 +274,11 @@ export default function HomePage() {
         <FadeIn>
           <div className="bg-[#D4F07D] py-4 sm:py-5 px-4 border-y border-[#153f2b]/10">
             <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-5 sm:gap-11 displayFont text-[17px] sm:text-[21px] font-bold tracking-[-0.02em] text-[#153f2b]">
-              <span>Bring your mission</span>
+              <span>People first</span>
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-[#153f2b] shrink-0" />
-              <span>Find your fit</span>
+              <span>Purpose always</span>
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-[#153f2b] shrink-0" />
-              <span>Move it forward</span>
+              <span>Possibility everywhere</span>
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-[#153f2b] shrink-0 hidden sm:inline" />
             </div>
           </div>
@@ -323,7 +323,7 @@ export default function HomePage() {
                 <Sprout className="w-10 h-10 text-[#153f2b]" />
                 <div>
                   <h3 className="displayFont text-[22px]! font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
-                    A greener tomorrow
+                    Bring your mission
                   </h3>
                   <p className="exact-body text-[#4A6656] font-medium">
                     For the people restoring our planet, one community at a
@@ -355,7 +355,7 @@ export default function HomePage() {
                 />
                 <div>
                   <h3 className="displayFont text-[22px]! font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
-                    A chance to learn
+                    Find your fit
                   </h3>
                   <p className="exact-body text-[#4A6656] font-medium">
                     For the people opening doors through education and
@@ -387,7 +387,7 @@ export default function HomePage() {
                 />
                 <div>
                   <h3 className="displayFont text-[22px]! font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
-                    Stronger communities
+                    Move it forward
                   </h3>
                   <p className="exact-body text-[#4A6656] font-medium">
                     For the people building places where everyone belongs.
