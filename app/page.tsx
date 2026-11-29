@@ -274,11 +274,11 @@ export default function HomePage() {
         <FadeIn>
           <div className="bg-[#D4F07D] py-4 sm:py-5 px-4 border-y border-[#153f2b]/10">
             <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-5 sm:gap-11 displayFont text-[17px] sm:text-[21px] font-bold tracking-[-0.02em] text-[#153f2b]">
-              <span>People first</span>
+              <span>Bring your mission</span>
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-[#153f2b] shrink-0" />
-              <span>Purpose always</span>
+              <span>Find your fit</span>
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-[#153f2b] shrink-0" />
-              <span>Possibility everywhere</span>
+              <span>Move it forward</span>
               <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-[#153f2b] shrink-0 hidden sm:inline" />
             </div>
           </div>
