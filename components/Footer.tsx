@@ -67,8 +67,8 @@ export default function Footer() {
               grassroots innovation.
             </p>
             <div className="pt-1 flex flex-wrap items-center gap-x-6 gap-y-2 exact-body text-xs text-[#4A6656] font-medium">
-              <span>hello@grantswap.com</span>
-              <span>press@grantswap.com</span>
+              <span>hello@grantswap.org</span>
+              <span>press@grantswap.org</span>
             </div>
           </div>
 
