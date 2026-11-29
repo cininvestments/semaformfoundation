@@ -42,20 +42,24 @@ export default function Footer() {
               across climate resilience, health equity, youth empowerment, and
               grassroots innovation.
             </p>
+            <div className="pt-1 flex flex-wrap items-center gap-x-6 gap-y-2 exact-body text-xs text-[#4A6656] font-medium">
+              <span>hello@grantswap.com</span>
+              <span>press@grantswap.com</span>
+            </div>
           </div>
 
           <div className="flex flex-wrap gap-6 sm:gap-8 items-start text-[13px]! font-bold!">
             <Link href="/explore" className={footerLinkClass}>
               Explore grants
             </Link>
+            <Link href="/handshake-summit" className={footerLinkClass}>
+              Handshake Summit
+            </Link>
             <Link href="/for-volunteers" className={footerLinkClass}>
               For volunteers
             </Link>
             <Link href="/about" className={footerLinkClass}>
               About us
-            </Link>
-            <Link href="/our-team" className={footerLinkClass}>
-              Our team
             </Link>
             <Link href="/login" className={footerLinkClass}>
               Log in
@@ -64,7 +68,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 exact-body text-xs text-[#4A6656] font-medium">
-          <p>© 2026 Grant Swap by Semaform</p>
+          <p>© 2026 Grant Swap, an initiative of Semaform Foundation</p>
           <p>Built for people. Made for possibility.</p>
           <p>Community imagery is AI-generated.</p>
         </div>

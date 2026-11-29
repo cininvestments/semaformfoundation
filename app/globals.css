@@ -27,10 +27,13 @@
 @theme {
   --color-cream: #faf8f2;
   --color-forest: #153f2b;
+  --color-forest-deep: #14532d;
   --color-forest-muted: #4a6656;
+  --color-growth-green: #16a34a;
   --color-lime: #d4f07d;
   --color-lime-hover: #c5e663;
   --color-orange: #ff6b2b;
+  --color-orange-action: #f97316;
   --color-orange-accent: #ff8c42;
   --color-editorial-rust: #bb4416;
   --color-card-green: #e5f3d4;

@@ -114,23 +114,6 @@ function BookOpen({ className }: IconProps) {
   );
 }
 
-function Users({ className }: IconProps) {
-  return (
-    <svg
-      className={className}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2m6-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm10 10v-2a4 4 0 0 0-3-3.9m-1-12a4 4 0 0 1 0 7.8" />
-    </svg>
-  );
-}
-
 function Sparkles({ className }: IconProps) {
   return (
     <svg
@@ -150,6 +133,24 @@ function Sparkles({ className }: IconProps) {
       <path d="M20 2v4" />
       <path d="M22 4h-4" />
       <circle cx="4" cy="20" r="2" />
+    </svg>
+  );
+}
+
+function ShieldCheck({ className }: IconProps) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+      <path d="m9 12 2 2 4-4" />
     </svg>
   );
 }
@@ -426,7 +427,7 @@ export default function HomePage() {
               Whatever moves you, there’s a place to begin.
               <Link
                 href="/explore"
-                className="exact-body font-bold  underline-offset-4 hover:text-[#FF6B2B]"
+                className="exact-body font-bold underline-offset-4 hover:text-[#FF6B2B]"
               >
                 Tell us about your mission →
               </Link>
@@ -546,7 +547,98 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 6. VOLUNTEER / COMMUNITY SPLIT SECTION */}
+        {/* 5B. HANDSHAKE SUMMIT & AWARDS CONVENING SECTION */}
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 border-b border-[#153f2b]/10">
+          <FadeIn className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+            <div>
+              <p className="inline-flex items-center gap-2.5 exact-body text-xs font-bold tracking-[0.16em] uppercase text-[#153f2b] mb-3">
+                <span
+                  className="w-2.5 h-2.5 rounded-full bg-[#FF6B2B] shrink-0"
+                  aria-hidden="true"
+                />
+                <span>FLAGSHIP CONVENING &amp; RECOGNITION</span>
+              </p>
+              <h2 className="displayFont text-4xl sm:text-5xl lg:text-[50px] font-bold leading-[1.05] tracking-[-2.2px] text-[#153f2b]">
+                Handshake Summit
+                <span className="block editorialFont text-3xl sm:text-4xl lg:text-[44px] leading-tight mt-1">
+                  &amp; Awards across global stages.
+                </span>
+              </h2>
+            </div>
+
+            <div className="space-y-4 max-w-md">
+              <p className="exact-body text-[#4A6656] font-medium leading-relaxed">
+                Held on the sidelines of major global gatherings, Handshake
+                editions spotlight honorees, spark Deal Circles introductions,
+                and connect verified changemakers directly to capital.
+              </p>
+              <Link
+                href="/handshake-summit"
+                className="inline-flex items-center gap-2 bg-[#153f2b] hover:bg-[#0E2B1B] text-[#FAF8F2] exact-body font-semibold px-6 py-3 rounded-full transition-colors"
+              >
+                <span>Explore Handshake editions</span>
+                <ArrowUpRight className="w-4 h-4 text-[#D4F07D]" />
+              </Link>
+            </div>
+          </FadeIn>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <FadeIn
+              delay={0.05}
+              className="rounded-[24px] bg-[#E5F3D4] p-6 sm:p-7 flex flex-col justify-between space-y-5"
+            >
+              <span className="inline-block self-start bg-[#153f2b] text-[#FAF8F2] bodyFont text-[11px] font-semibold px-3 py-1 rounded-full">
+                UN Climate Sideline
+              </span>
+              <div>
+                <h3 className="displayFont text-2xl font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
+                  Handshake COP
+                </h3>
+                <p className="exact-body text-[#4A6656] font-medium">
+                  Climate finance, local adaptation, and frontline community
+                  innovation.
+                </p>
+              </div>
+            </FadeIn>
+
+            <FadeIn
+              delay={0.12}
+              className="rounded-[24px] bg-[#FCE4D6] p-6 sm:p-7 flex flex-col justify-between space-y-5"
+            >
+              <span className="inline-block self-start bg-[#153f2b] text-[#FAF8F2] bodyFont text-[11px] font-semibold px-3 py-1 rounded-full">
+                UN CSW Sideline
+              </span>
+              <div>
+                <h3 className="displayFont text-2xl font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
+                  Handshake CSW
+                </h3>
+                <p className="exact-body text-[#4A6656] font-medium">
+                  Women&apos;s economic empowerment, leadership recognition, and
+                  gender-aligned capital.
+                </p>
+              </div>
+            </FadeIn>
+
+            <FadeIn
+              delay={0.2}
+              className="rounded-[24px] bg-[#F7F1C6] p-6 sm:p-7 flex flex-col justify-between space-y-5"
+            >
+              <span className="inline-block self-start bg-[#153f2b] text-[#FAF8F2] bodyFont text-[11px] font-semibold px-3 py-1 rounded-full">
+                UNGA, WEF &amp; Cannes Lions
+              </span>
+              <div>
+                <h3 className="displayFont text-2xl font-bold tracking-[-0.02em] text-[#153f2b] mb-2">
+                  Global Editions &amp; Awards
+                </h3>
+                <p className="exact-body text-[#4A6656] font-medium">
+                  Honoring Global Pioneers and Elite Humanitarian Hall of Fame
+                  leaders with Deal Circles access.
+                </p>
+              </div>
+            </FadeIn>
+          </div>
+        </section>
+
         {/* 6. VOLUNTEER / COMMUNITY SPLIT SECTION */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
@@ -612,7 +704,6 @@ export default function HomePage() {
         </section>
 
         {/* 7. FULL-BLEED LIME GREEN CLOSING CTA BANNER */}
-        {/* 7. FULL-BLEED LIME GREEN CLOSING CTA BANNER */}
         <section className="bg-[#D4F07D] py-24 md:py-28 px-4 text-center">
           <FadeIn className="max-w-4xl mx-auto space-y-6">
             <p className="exact-body text-[11px] sm:text-xs font-bold tracking-[0.18em] uppercase text-[#153f2b]">
@@ -639,6 +730,74 @@ export default function HomePage() {
             <p className="exact-body text-xs sm:text-[13px] text-[#153f2b]/85 font-medium">
               Start with your organization. Build from there.
             </p>
+          </FadeIn>
+        </section>
+
+        {/* 8. NONPROFIT CREDIBILITY, TRANSPARENCY & TRUST STRIP */}
+        <section className="bg-[#FAF8F2] py-16 md:py-20 px-4 sm:px-6 lg:px-8 border-t border-[#153f2b]/10">
+          <FadeIn className="max-w-6xl mx-auto text-center space-y-8">
+            <div className="space-y-2">
+              <p className="exact-body text-[11px] sm:text-xs font-bold tracking-[0.16em] uppercase text-[#4A6656]">
+                ACCOUNTABILITY &amp; TRANSPARENCY
+              </p>
+              <h2 className="displayFont text-2xl sm:text-3xl font-bold tracking-[-0.02em] text-[#153f2b]">
+                Built for verified impact and clear governance.
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
+              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
+                <div className="flex items-center gap-2 text-[#153f2b]">
+                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
+                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
+                    Document Verification
+                  </span>
+                </div>
+                <p className="exact-body text-xs text-[#4A6656] font-medium">
+                  Registration certificates, tax-exempt status, proof of
+                  address, and board checks.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
+                <div className="flex items-center gap-2 text-[#153f2b]">
+                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
+                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
+                    Geo-Tagged Regions
+                  </span>
+                </div>
+                <p className="exact-body text-xs text-[#4A6656] font-medium">
+                  Structured across Africa, North America, and Europe by country
+                  and city.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
+                <div className="flex items-center gap-2 text-[#153f2b]">
+                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
+                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
+                    Staged Milestones
+                  </span>
+                </div>
+                <p className="exact-body text-xs text-[#4A6656] font-medium">
+                  Evidence-backed funding stages and transparent impact
+                  reporting dashboards.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-[#153f2b]/15 bg-white p-5 space-y-2">
+                <div className="flex items-center gap-2 text-[#153f2b]">
+                  <ShieldCheck className="w-4 h-4 text-[#16a34a] shrink-0" />
+                  <span className="exact-body text-xs font-bold uppercase tracking-wider">
+                    Semaform Foundation
+                  </span>
+                </div>
+                <p className="exact-body text-xs text-[#4A6656] font-medium">
+                  Clear simulated demo indicators on AI matching, payments, and
+                  disbursements.
+                </p>
+              </div>
+            </div>
           </FadeIn>
         </section>
       </main>

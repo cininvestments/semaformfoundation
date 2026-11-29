@@ -65,6 +65,9 @@ export default function Navbar() {
           <Link href="/explore" className={navLinkClass}>
             Explore grants
           </Link>
+          <Link href="/handshake-summit" className={navLinkClass}>
+            Handshake Summit
+          </Link>
           <Link href="/how-it-works" className={navLinkClass}>
             How it works
           </Link>
@@ -79,7 +82,7 @@ export default function Navbar() {
             href="/login"
             className="hidden sm:inline-flex group px-3 sm:px-5 py-2 sm:py-2.5 rounded-full hover:bg-[#E7E4D8] transition-colors"
           >
-            <span className="relative  inline-block pb-0.5 exact-body text-xs sm:text-sm text-[#153f2b] after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[2px] after:bg-[#153f2b] after:origin-left after:scale-x-0 group-hover:after:scale-x-100 after:transition-transform after:duration-200">
+            <span className="relative inline-block pb-0.5 exact-body text-xs sm:text-sm text-[#153f2b] after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[2px] after:bg-[#153f2b] after:origin-left after:scale-x-0 group-hover:after:scale-x-100 after:transition-transform after:duration-200">
               Log in
             </span>
           </Link>
