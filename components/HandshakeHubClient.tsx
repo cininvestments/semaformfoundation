@@ -240,6 +240,122 @@ export default function HandshakeHubClient() {
         </div>
       </section>
 
+      {/* PREVIOUS EVENT — COP31 MEDIA RECAP */}
+      <section
+        id="previous-event"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6"
+      >
+        <FadeIn className="space-y-3">
+          <p className="exact-body text-xs font-bold tracking-[0.16em] uppercase text-[#4A6656]">
+            PREVIOUS EVENT · COP31
+          </p>
+          <h2 className="displayFont text-3xl sm:text-5xl font-bold tracking-[-2px] text-[#153f2b]">
+            Handshake at COP31: the Grant Swipe launch.
+          </h2>
+          <p className="exact-body text-[#4A6656] font-medium max-w-2xl leading-relaxed">
+            On 13 November 2026, the Handshake Summit &amp; Awards met at the
+            Ghana Pavilion, A270, in the Blue Zone at COP31 in Antalya,
+            Türkiye, presented by Semaform Foundation and ConcordeApp.
+            The summit honoured 20 African climate leaders and launched
+            Grant Swipe — now Grant Swap — endorsed by Enebi Opaluwa of
+            BudgIT Foundation.
+          </p>
+          <p className="exact-body text-sm text-[#4A6656] font-medium">
+            Keynote: Ayo Sotinrin, Managing Director, Bank of Agriculture,
+            Nigeria. “Happy and Hungry” panel moderated by Chaste Inegbedion.
+          </p>
+        </FadeIn>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <a href="https://youtu.be/zsuAFXFHdiE" className="space-y-2 block">
+            <div className="overflow-hidden aspect-video rounded-[28px] bg-[#E5F3D4] border border-[#153f2b]/10">
+              <img
+                src="https://i.ytimg.com/vi/zsuAFXFHdiE/maxresdefault.jpg"
+                alt="Youth Leadership Award presentation at the Handshake Summit & Awards at COP31"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <p className="exact-body text-xs text-[#4A6656] font-medium">
+              Prince Osawemwenhio Uwagboe, Youth Leadership Award, at COP31.
+              Still from the summit recap video — tap to watch.
+            </p>
+          </a>
+
+          <a href="https://youtu.be/MwUDysNgAKA" className="space-y-2 block">
+            <div className="overflow-hidden aspect-video rounded-[28px] bg-[#E5F3D4] border border-[#153f2b]/10">
+              <img
+                src="https://i.ytimg.com/vi/MwUDysNgAKA/maxresdefault.jpg"
+                alt="Attendees at the Handshake Summit & Awards at COP31"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <p className="exact-body text-xs text-[#4A6656] font-medium">
+              At the Handshake Summit &amp; Awards at COP31. Still from the
+              BusinessDay TV video — tap to watch. Photo credit: BusinessDay TV.
+            </p>
+          </a>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="space-y-2">
+            <div className="overflow-hidden aspect-video rounded-[28px] bg-[#E5F3D4] border border-[#153f2b]/10">
+              <iframe
+                className="w-full h-full"
+                src="https://www.youtube.com/embed/zsuAFXFHdiE"
+                title="COP31 Handshake Summit Recap: AI Grant Swipe Launch & 20 African Climate Leaders"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+            <p className="exact-body text-xs text-[#4A6656] font-medium">
+              COP31 Handshake Summit recap — Grant Swipe launch and the 20
+              honourees.{" "}
+              <a
+                className="font-bold text-[#153f2b] underline underline-offset-4"
+                href="https://youtu.be/zsuAFXFHdiE"
+              >
+                Watch on YouTube
+              </a>
+            </p>
+          </div>
+
+          <div className="space-y-2">
+            <div className="overflow-hidden aspect-video rounded-[28px] bg-[#E5F3D4] border border-[#153f2b]/10">
+              <iframe
+                className="w-full h-full"
+                src="https://www.youtube.com/embed/MwUDysNgAKA"
+                title="Semaform launches AI grant platform, honours 20 African climate leaders at COP31"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+            <p className="exact-body text-xs text-[#4A6656] font-medium">
+              Semaform launches its AI grant platform at COP31.{" "}
+              <a
+                className="font-bold text-[#153f2b] underline underline-offset-4"
+                href="https://youtu.be/MwUDysNgAKA"
+              >
+                Watch on YouTube
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <p className="exact-body text-xs text-[#4A6656] font-medium">
+          Photos in the event report are credited to AdeRoyal Media Hub. Read
+          the report:{" "}
+          <a
+            className="font-bold text-[#153f2b] underline underline-offset-4"
+            href="https://glaziang.com/cop31-celebrates-20-african-climate-leaders/"
+          >
+            Handshake Summit &amp; Awards at COP31 celebrates 20 African
+            climate leaders — Glazia
+          </a>
+          . Launched as Grant Swipe; now Grant Swap.
+        </p>
+      </section>
+
+
       {/* 2. EDITIONS HUB */}
       <section
         id="editions"
