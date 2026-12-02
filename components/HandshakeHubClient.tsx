@@ -22,6 +22,8 @@ interface SummitEdition {
   imageAlt: string;
   hasBgOverlay?: boolean;
   highlight: string;
+  mediaLabel?: string;
+  mediaUrl?: string;
 }
 
 const EDITIONS: SummitEdition[] = [
@@ -61,10 +63,13 @@ const EDITIONS: SummitEdition[] = [
     region: "North America",
     cardBg: "bg-[#F7F1C6]",
     image:
-      "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80",
-    imageAlt: "Women leaders and mentors collaborating together",
+      "https://drive.google.com/thumbnail?id=1BMGIH4JbGJ_xuscUdlQ1fP46oSSlWBZy&sz=w1000",
+    imageAlt: "Handshake Summit panel at the Ghana Pavilion, COP31",
     hasBgOverlay: true,
     highlight: "Women-led grantee spotlight & gender-lens introductions",
+    mediaLabel: "Watch ChannelsTV report — COP31",
+    mediaUrl:
+      "https://www.instagram.com/reel/DgLcEm2hYcm/?knvt=MXcxMmRndGV4aGtmaQ==",
   },
   {
     id: "handshake-unga",
@@ -75,9 +80,11 @@ const EDITIONS: SummitEdition[] = [
     region: "North America",
     cardBg: "bg-[#E5F3D4]",
     image:
-      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=80",
-    imageAlt: "Community partners smiling together",
+      "https://i.ytimg.com/vi/HJvOENTtZTU/maxresdefault.jpg",
+    imageAlt: "Still from the Grant Swap demo video",
     highlight: "Cross-sector partnership pledges & post-summit pipeline",
+    mediaLabel: "Watch Grant Swap demo — COP31 launch",
+    mediaUrl: "https://www.youtube.com/watch?v=HJvOENTtZTU",
   },
   {
     id: "handshake-wef",
@@ -435,6 +442,16 @@ export default function HandshakeHubClient() {
                     <p className="exact-body text-xs font-semibold text-[#153f2b] pt-1">
                       {edition.highlight}
                     </p>
+                    {edition.mediaUrl && (
+                      <a
+                        href={edition.mediaUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="exact-body text-xs font-bold text-[#153f2b] underline underline-offset-4"
+                      >
+                        {edition.mediaLabel} ↗
+                      </a>
+                    )}
                   </div>
 
                   <div className="pt-3 border-t border-[#153f2b]/10 flex items-center justify-end">
