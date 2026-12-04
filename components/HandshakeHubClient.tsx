@@ -4,9 +4,9 @@ import { useState } from "react";
 import Link from "next/link";
 import FadeIn from "./FadeIn";
 
-const PARTNER_LOGOS: { name: string; src: string }[] = [
+const PARTNER_LOGOS: { name: string; src: string; dark?: boolean }[] = [
   { name: "COP31 Turkiye Antalya", src: "/images/partners/partner-cop31-turkiye.png" },
-  { name: "Semaform Foundation", src: "/images/sema-logo.png" },
+  { name: "Semaform Foundation", src: "/images/partners/partner-semaform-foundation.png", dark: true },
   { name: "Grant Swap by Semaform", src: "/images/partners/partner-grant-swap.png" },
   { name: "Bank of Agriculture", src: "/images/partners/partner-boa-bank-of-agriculture.png" },
   { name: "CSDevNet", src: "/images/partners/partner-csdevnet.png" },
@@ -785,7 +785,7 @@ export default function HandshakeHubClient() {
             {PARTNER_LOGOS.map((partner) => (
               <div
                 key={partner.name}
-                className="rounded-2xl bg-white border border-[#153f2b]/15 p-4 h-28 flex items-center justify-center"
+                className={`rounded-2xl border border-[#153f2b]/15 p-4 h-28 flex items-center justify-center ${partner.dark ? "bg-[#004B34]" : "bg-white"}`}
               >
                 <img
                   src={partner.src}
