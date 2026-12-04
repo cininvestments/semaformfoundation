@@ -163,24 +163,27 @@ The rebrand window in that plan was 28 November – 7 December 2026, with a
 trademark filing deadline of 5 December 2026 for the CEO / Legal Team.
 Filing status was not confirmed in the material reviewed for this README.
 Do not add funding figures, user counts or country counts to the rebrand
-banner — the source documents disagree on those figures (see below).
+banner — Chaste confirmed by email on 4 December 2026 that the Grant Swap
+raise is $300,000 and the country count stays off the site until it can be
+sourced (see below).
 
 ## Open questions — do not publish past these without an answer from Chaste
 
-1. **Funding and scale figures differ** between the pitch script
-   ($200,000 / 20 countries), the 8-page product requirements document
-   ($100,000 / 10 countries in 12 months) and the Semaform pitch deck
-   ($300,000 Foundation ask). No single figure is used in this README or
-   on the demo. Do not add one until Chaste confirms which figure, if any,
-   is correct and sourced.
-2. **Team / CTO differs.** This repository’s team page lists Kefas Longshak
-   as CTO. The live semaformfoundation.org site checked on 2 December 2026
-   listed Francis Ekah as CTO. Do not change the team listing until Chaste
-   confirms who is correct.
-3. **Contact details differ.** The live site uses semaformfoundation.org /
-   hello@semaformfoundation.org. The pitch deck’s last slide uses
-   semaform.org / hello@semaform.org. Keep the live foundation domain
-   unless Chaste says otherwise.
+1. **Funding and scale figures — settled by Chaste on 4 December 2026.**
+   Chaste confirmed by email that the Grant Swap raise is $300,000 and that
+   the $200,000 / 20 countries figure in the pitch script and the $100,000 /
+   10 countries figure in the 8-page product requirements document are
+   superseded. The country count stays off the site until it can be sourced.
+   No funding figure is used on the demo pages in this repository.
+2. **Team / CTO — settled by Chaste on 4 December 2026.** Chaste confirmed
+   by email that Francis (Ekah Francis Ayomide) is Managing Partner & CTO
+   and that Kefas Longshak is a former CTO whose name comes out of the deck
+   and the repository wherever it still appears. The team page in this
+   repository has been updated to match.
+3. **Contact details — settled by Chaste on 4 December 2026.** Chaste
+   confirmed by email that semaformfoundation.org is correct and that
+   semaform.org / hello@semaform.org in the old deck is stale and comes out.
+   No semaform.org address appears in the code in this repository.
 4. **Statistics in the pitch script and deck** (for example, unclaimed-grant
    totals and founder drop-off rates, and market-size figures) were stated
    in those files with no source supplied in the material reviewed. Do not

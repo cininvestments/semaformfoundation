@@ -257,7 +257,7 @@ export default function HandshakeHubClient() {
             PREVIOUS EVENT · COP31
           </p>
           <h2 className="displayFont text-3xl sm:text-5xl font-bold tracking-[-2px] text-[#153f2b]">
-            Handshake at COP31: the Grant Swipe launch.
+            Handshake at COP31: the Grant Swap launch.
           </h2>
           <p className="exact-body text-[#4A6656] font-medium max-w-2xl leading-relaxed">
             On 13 November 2026, the Handshake Summit &amp; Awards met at the
