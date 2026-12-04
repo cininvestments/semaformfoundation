@@ -7,7 +7,7 @@ import FadeIn from "./FadeIn";
 const PARTNER_LOGOS: { name: string; src: string }[] = [
   { name: "COP31 Turkiye Antalya", src: "/images/partners/partner-cop31-turkiye.png" },
   { name: "Semaform Foundation", src: "/images/sema-logo.png" },
-  { name: "Grant Swap by Semaform", src: "/images/partners/partner-grant-swap.png"},
+  { name: "Grant Swap by Semaform", src: "/images/partners/partner-grant-swap.png" },
   { name: "Bank of Agriculture", src: "/images/partners/partner-boa-bank-of-agriculture.png" },
   { name: "CSDevNet", src: "/images/partners/partner-csdevnet.png" },
   { name: "Brisa Women Foundation", src: "/images/partners/partner-brisa-women-foundation.png" },
