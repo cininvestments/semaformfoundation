@@ -4,6 +4,34 @@ import { useState } from "react";
 import Link from "next/link";
 import FadeIn from "./FadeIn";
 
+const PARTNER_LOGOS: { name: string; src: string }[] = [
+  { name: "COP31 Turkiye Antalya", src: "/images/partners/partner-cop31-turkiye.png" },
+  { name: "Semaform Foundation", src: "/images/sema-logo.png" },
+  { name: "Bank of Agriculture", src: "/images/partners/partner-boa-bank-of-agriculture.png" },
+  { name: "CSDevNet", src: "/images/partners/partner-csdevnet.png" },
+  { name: "Brisa Women Foundation", src: "/images/partners/partner-brisa-women-foundation.png" },
+  { name: "Nigerian House of Representatives", src: "/images/partners/partner-house-of-representatives.png" },
+  { name: "Office of the Special Adviser, Climate Change and Circular Economy", src: "/images/partners/partner-special-adviser-climate-change.png" },
+  { name: "Office of the Special Assistant to the President on Climate Change Matters", src: "/images/partners/partner-special-assistant-president-climate.png" },
+  { name: "LASEPA", src: "/images/partners/partner-lasepa.png" },
+  { name: "CCIS - Center for Community Impact and Sustainability", src: "/images/partners/partner-ccis.png" },
+  { name: "World Impact Initiative", src: "/images/partners/partner-world-impact-initiative.png" },
+  { name: "The Ebaidebheki Initiative", src: "/images/partners/partner-ebaidebheki-initiative.png" },
+  { name: "Eavesdrop Communication Services Ltd", src: "/images/partners/partner-eavesdrop.png" },
+  { name: "BudgIT", src: "/images/partners/partner-budgit.png" },
+];
+
+const PARTNER_NAMES: string[] = [
+  "United Nations Climate Change",
+  "ConcordeApp",
+  "Glazia",
+  "Clean Cyclers",
+  "Sustainability Unscripted",
+  "G-SEL Network",
+  "Ghana Pavilion",
+  "Environmental Protection Authority, Ghana",
+];
+
 type EditionCategory =
   | "All"
   | "Climate & Finance"
@@ -735,6 +763,47 @@ export default function HandshakeHubClient() {
             >
               Continue to matched grants →
             </Link>
+          </div>
+        </FadeIn>
+      </section>
+      {/* 5. PARTNERS */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16">
+        <FadeIn className="space-y-6">
+          <div className="space-y-3">
+            <p className="exact-body text-xs font-bold tracking-[0.16em] uppercase text-[#4A6656]">
+              PARTNERS · COP31
+            </p>
+            <h2 className="displayFont text-2xl sm:text-4xl font-bold tracking-[-1.4px] text-[#153f2b]">
+              Organisations that worked with us at COP31.
+            </h2>
+            <p className="exact-body text-[#4A6656] font-medium max-w-2xl leading-relaxed">
+              The logos below are from the COP31 partner banner. Names without a logo are shown as text for now, and will be replaced with logos when clean files arrive.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+            {PARTNER_LOGOS.map((partner) => (
+              <div
+                key={partner.name}
+                className="rounded-2xl bg-white border border-[#153f2b]/15 p-4 h-28 flex items-center justify-center"
+              >
+                <img
+                  src={partner.src}
+                  alt={partner.name}
+                  loading="lazy"
+                  className="max-h-16 w-auto max-w-full object-contain"
+                />
+              </div>
+            ))}
+            {PARTNER_NAMES.map((name) => (
+              <div
+                key={name}
+                className="rounded-2xl bg-white border border-[#153f2b]/15 p-4 h-28 flex items-center justify-center"
+              >
+                <p className="exact-body text-sm font-bold text-center text-[#153f2b]">
+                  {name}
+                </p>
+              </div>
+            ))}
           </div>
         </FadeIn>
       </section>
