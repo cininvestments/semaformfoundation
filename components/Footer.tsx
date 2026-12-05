@@ -106,7 +106,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 exact-body text-xs text-[#4A6656] font-medium">
+        <p className="mt-10 border-t border-[#153f2b]/10 pt-6 text-[13px] leading-relaxed text-[#4A6656]">Semaform Foundation is a 501(c)(3) tax-exempt organisation (IRS ruling September 2025), Tulsa, Oklahoma, USA. Determination letter and Form 990-N available on request: hello@semaformfoundation.org.</p><div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 exact-body text-xs text-[#4A6656] font-medium">
           <p>© 2026 Grant Swap, an initiative of Semaform Foundation</p>
           <p>Built for people. Made for possibility.</p>
           <p>Community imagery is AI-generated.</p>
