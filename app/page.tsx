@@ -270,7 +270,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 2. LIME GREEN DIVIDER BANNER */}
+        <section className="bg-[#153f2b] px-4 py-10 sm:px-6 sm:py-12 lg:px-8"><div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 text-center sm:grid-cols-3 sm:text-left"><p className="displayFont text-xl font-bold leading-snug text-[#FAF8F2] sm:text-2xl">$750,000+ redirected through programme efficiencies</p><p className="displayFont text-xl font-bold leading-snug text-[#FAF8F2] sm:text-2xl">29,000+ menstrual care kits delivered through Sanicle</p><p className="displayFont text-xl font-bold leading-snug text-[#FAF8F2] sm:text-2xl">70% of allocations committed to women-led social innovations</p></div></section>{/* 2. LIME GREEN DIVIDER BANNER */}
         <FadeIn>
           <div className="bg-[#D4F07D] py-4 sm:py-5 px-4 border-y border-[#153f2b]/10">
             <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-5 sm:gap-11 displayFont text-[17px] sm:text-[21px] font-bold tracking-[-0.02em] text-[#153f2b]">
@@ -646,7 +646,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      <Footer />
+      <section className="bg-[#FAF8F2] px-4 py-10 text-center sm:px-6 lg:px-8"><p className="exact-body mx-auto max-w-3xl text-sm leading-relaxed text-[#153f2b] sm:text-base">For funders: Grant Swap is a programme of Semaform Foundation, a 501(c)(3) tax-exempt organisation based in Tulsa, Oklahoma, USA. To request our diligence pack, write to hello@semaformfoundation.org.</p></section><Footer />
     </div>
   );
 }
