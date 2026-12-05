@@ -184,7 +184,7 @@ const TEAM_MEMBERS: TeamMember[] = [
   {
     id: "chaste-inegbedion",
     name: "Chaste Inegbedion",
-    role: "Head of Happiness",
+    role: "Head of Yes",
     track: "Leadership & Strategy",
     bio: "Chief strategist focused on decisions that maximize measurable global impact and revenue.",
     portraitFrameBg: "bg-[#9AD97A]",
