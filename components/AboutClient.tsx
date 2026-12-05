@@ -161,7 +161,7 @@ export default function AboutClient() {
               milestones, and gain global visibility.
             </p>
 
-            <div className="pt-3 border-t border-[#153f2b]/12 flex flex-wrap items-center gap-4 exact-body text-xs font-semibold text-[#153f2b]">
+            <p className="exact-body text-xs sm:text-sm text-[#4A6656] font-medium leading-relaxed">Semaform Foundation is based in Tulsa, Oklahoma, the home of Black Wall Street. Our work begins there, with the churches, founders and neighbourhood institutions of Tulsa, and carries to the global rooms where capital and policy are decided.</p><div className="pt-3 border-t border-[#153f2b]/12 flex flex-wrap items-center gap-4 exact-body text-xs font-semibold text-[#153f2b]">
               <span className="inline-flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-[#FF6B2B]" />
                 <span>Africa · North America · Europe</span>
